@@ -4,121 +4,62 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Serenus · Danışan Yönetim Sistemi</title>
-<meta name="description" content="Serenus; psikolojik danışmanlık merkezleri ve uzmanlar için randevu, danışan kaydı, seans notu, muhasebe ve hakediş takibini tek panelde toplayan danışan yönetim sistemidir.">
+<meta name="description" content="Serenus; psikolojik danışmanlık merkezleri ve uzmanlar için randevu, danışan kaydı, muhasebe ve hakediş takibini tek panelde toplayan danışan yönetim sistemidir.">
+<link rel="canonical" href="https://serenus.com.tr/">
 <meta name="theme-color" content="#FFFFFF">
-<meta property="og:title" content="Serenus · Danışan Yönetim Sistemi">
-<meta property="og:description" content="Danışma merkezleri için randevu, danışan, muhasebe ve hakediş yönetimi tek panelde.">
-<meta property="og:type" content="website">
-<link rel="icon" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-@font-face{font-family:Manrope;font-weight:400;font-style:normal;font-display:swap;src:url(fonts/manrope-v23-latin_latin-ext-regular.woff2) format('woff2')}@font-face{font-family:Manrope;font-weight:500;font-style:normal;font-display:swap;src:url(fonts/manrope-v23-latin_latin-ext-500.woff2) format('woff2')}@font-face{font-family:Manrope;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/manrope-v23-latin_latin-ext-600.woff2) format('woff2')}@font-face{font-family:Manrope;font-weight:700;font-style:normal;font-display:swap;src:url(fonts/manrope-v23-latin_latin-ext-700.woff2) format('woff2')}@font-face{font-family:Poppins;font-weight:500;font-style:normal;font-display:swap;src:url(fonts/poppins-v24-latin_latin-ext-500.woff2) format('woff2')}@font-face{font-family:Poppins;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/poppins-v24-latin_latin-ext-600.woff2) format('woff2')}
-:root{--bg:#FFFFFF;--soft:#F2F8FA;--ink:#0B2A3F;--mut:#4A6574;--line:#D8E5EB;--cy:#0A93A4;--navy:#1F5AA6;--deep:#0E3A63}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.7 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.w{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
-h1,h2,h3{font-family:Poppins,Manrope,sans-serif;letter-spacing:-.02em;text-wrap:balance;line-height:1.2}
-a{color:inherit}
-header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-header img{height:34px;width:auto;display:block}
-nav{display:flex;align-items:center;gap:22px;font-size:15px;font-weight:600}
-nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none;border:1.5px solid var(--navy);color:var(--navy);background:#fff;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(31,90,166,.18)}
-.btn.p{background:var(--navy);color:#fff}
-nav .btn{height:40px;padding:0 18px;color:#fff}
-.hero{padding:64px 0 36px;background:linear-gradient(180deg,var(--soft),#fff)}
-.hero .w{text-align:center}
-.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cy);margin-bottom:14px}
-.hero h1{font-size:clamp(32px,5.4vw,56px);font-weight:600;max-width:17em;margin:0 auto 18px}
-.hero p.lead{color:var(--mut);font-size:clamp(17px,2vw,20px);max-width:36em;margin:0 auto 30px;text-wrap:balance}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.shot{margin:44px auto 0;max-width:1040px;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(14,58,99,.18)}
-.shot img{display:block;width:100%;height:auto}
-section{padding:84px 0}
-.hd{text-align:center;max-width:36em;margin:0 auto 46px}
-.hd h2{font-size:clamp(26px,3.6vw,38px);font-weight:600;margin-bottom:12px}
-.hd p{color:var(--mut)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
-.card .ic{width:42px;height:42px;border-radius:12px;background:var(--soft);color:var(--cy);display:grid;place-items:center;margin-bottom:14px}
-.card h3{font-size:18px;font-weight:600;margin-bottom:6px;letter-spacing:-.01em}
-.card p{color:var(--mut);font-size:15.5px;line-height:1.6}
-.soft{background:var(--soft)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
-.split h2{font-size:clamp(24px,3.2vw,34px);font-weight:600;margin-bottom:14px}
-.split p{color:var(--mut);margin-bottom:16px}
-.ticks{list-style:none;padding:0;display:grid;gap:10px}
-.ticks li{position:relative;padding-left:30px;font-weight:600;font-size:16px}
-.ticks li::before{content:"";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:50%;background:var(--cy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
-.shot.s2{margin:0}
-.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.roles .card h3{color:var(--navy)}
-.final{background:linear-gradient(135deg,var(--deep),var(--navy));color:#fff;text-align:center}
-.final h2{font-size:clamp(26px,3.6vw,38px);font-weight:600;margin-bottom:12px}
-.final p{opacity:.9;max-width:34em;margin:0 auto 26px}
-.final .btn{border-color:#fff;color:#fff;background:transparent}
-.final .btn.p{background:#fff;color:var(--deep)}
-footer{padding:34px 0;font-size:14px;color:var(--mut)}
-footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
-footer nav{font-size:14px;gap:18px;flex-wrap:wrap}
-@media(max-width:860px){.grid,.roles{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:28px}section{padding:60px 0}nav a:not(.btn){display:none}.hero{padding-top:44px}}
-</style>
+<meta property="og:title" content="Serenus · Danışan Yönetim Sistemi"><meta property="og:description" content="Serenus; psikolojik danışmanlık merkezleri ve uzmanlar için randevu, danışan kaydı, muhasebe ve hakediş takibini tek panelde toplayan danışan yönetim sistemidir."><meta property="og:type" content="website">
+<link rel="icon" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<header><div class="w"><a href="/" aria-label="Serenus"><img src="logo-yatay.svg" alt="Serenus · Danışan Yönetim Sistemi"></a><nav><a href="#ozellikler">Özellikler</a><a href="#roller">Roller</a><a href="#guvenlik">Veri güvenliği</a><a class="btn p" href="mailto:info@serenus.com.tr?subject=Serenus%20hakk%C4%B1nda%20bilgi">Bilgi alın</a></nav></div></header>
-
+<body><header><div class="w"><a href="/" aria-label="Serenus ana sayfa"><img src="logo-yatay.svg" alt="Serenus · Danışan Yönetim Sistemi"></a><nav class="m" aria-label="Ana menü"><a href="/#ozellikler">Özellikler</a><a href="/#nasil">Nasıl çalışır</a><a href="/#sss">Sık sorulanlar</a><a class="btn p" href="/demo">Demo talep et</a></nav></div></header>
 <main>
 <div class="hero"><div class="w">
 <span class="eyebrow">Danışma merkezleri için</span>
 <h1>Merkezinizin tüm işleyişi tek panelde</h1>
-<p class="lead">Randevu, danışan kaydı, seans notu, muhasebe ve uzman hakedişi. Serenus; psikolojik danışmanlık merkezleri ve uzmanlar için geliştirilen, sade ve hızlı bir yönetim sistemidir.</p>
-<div class="cta"><a class="btn p" href="mailto:info@serenus.com.tr?subject=Serenus%20hakk%C4%B1nda%20bilgi">Bilgi alın</a></div>
-<div class="shot"><img src="panel-ekrani.webp" width="1600" height="1000" alt="Serenus ana sayfa: günlük randevular, tahsilat ve haftalık özet" fetchpriority="high"></div>
+<p class="lead">Randevu, danışan kaydı, muhasebe ve uzman hakedişi. Serenus; psikolojik danışmanlık merkezleri için geliştirilen sade ve hızlı bir yönetim sistemidir.</p>
+<div class="cta"><a class="btn p" href="/demo">Demo talep et</a><a class="btn" href="#ozellikler">Özellikleri incele</a></div>
+<div class="chips"><span>Rol bazlı yetki</span><span>İşlem kaydı</span><span>KVKK formları hazır</span><span>Türkiye’de geliştirildi</span></div>
 </div></div>
 
 <section id="ozellikler"><div class="w">
 <div class="hd"><h2>Merkezin ihtiyaç duyduğu her şey</h2><p>Defter, tablo ve dağınık mesajlar yerine her işlem tek yerde, kimin ne zaman yaptığıyla birlikte kayıtlı.</p></div>
-<div class="grid">
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div><h3>Randevu ve takvim</h3><p>Uzman bazlı takvim, tekrarlayan randevular, çevrimiçi seans işareti ve günlük randevu listesi.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11a3 3 0 100-6M22 21c0-3-2-5-5-5.6"/></svg></div><h3>Danışan kartı</h3><p>İletişim bilgileri, veli bilgisi, randevu geçmişi, dosyalar ve formlar tek kartta.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div><h3>Formlar ve onamlar</h3><p>Aydınlatma metni ve açık rıza formlarını danışana bağlantıyla gönderin, onay kaydı otomatik tutulsun.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Muhasebe ve kasa</h3><p>Seans ücretleri, tahsilat, gelir ve gider kayıtları, kasa özeti ve Excel çıktısı.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5C17 4.6 14.8 3.5 12 3.5S7 4.6 7 6.5 9 9.5 12 10s5 1.5 5 3.5-2.2 3-5 3-5-1.1-5-3"/></svg></div><h3>Uzman hakedişi</h3><p>Uzman payları seanslardan hesaplanır; hakediş ve ödemeler muhasebede birlikte izlenir.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Raporlar ve takip</h3><p>Gelmeyen danışanları, bekleyen tahsilatı ve dönem özetlerini görün; takip gerektirenler öne çıkar.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></div><h3>Personel ve izinler</h3><p>Personel kayıtları, yıllık izin hakkı, izin formu ve izin kartı çıktısı.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><h3>Evrak kayıt</h3><p>Gelen ve giden yazıları sıra numarasıyla kaydedin; resmî yazı çıktısını merkez antetiyle alın.</p></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>İşlem kaydı</h3><p>Her kayıtta kimin, ne zaman oluşturduğu görünür; kurumsal düzen ve hesap verebilirlik için.</p></div>
-</div></div></section>
-
-<section class="soft"><div class="w split">
-<div><h2>Danışanın tüm geçmişi, bir tıkla</h2><p>Danışan satırına tıklayın; randevular, tahsilat durumu, veli ve uzman bilgisi, dosyalar ve gönderilen formlar karşınıza gelsin.</p>
-<ul class="ticks"><li>Randevu geçmişi ve ödeme durumu</li><li>Veli bilgisi ve ilgilenen veliye WhatsApp ile form gönderimi</li><li>Kaydı kimin, ne zaman oluşturduğu</li></ul></div>
-<div class="shot s2"><img src="danisan-karti.webp" width="1400" height="931" alt="Serenus danışan kartı" loading="lazy"></div>
+<div class="grid"><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div><h3>Randevu ve takvim</h3><p>Uzman bazlı takvim, tekrarlayan randevular, çevrimiçi seans işareti ve günlük randevu listesi.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11a3 3 0 100-6M22 21c0-3-2-5-5-5.6"/></svg></div><h3>Danışan kartı</h3><p>İletişim, veli bilgisi, randevu geçmişi, dosyalar ve formlar tek kartta.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div><h3>Formlar ve onamlar</h3><p>Aydınlatma ve açık rıza formlarını danışana bağlantıyla gönderin; onay kaydı otomatik tutulur.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Muhasebe ve kasa</h3><p>Seans ücretleri, tahsilat, gelir-gider, kasa özeti ve Excel çıktısı.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5C17 4.6 14.8 3.5 12 3.5S7 4.6 7 6.5 9 9.5 12 10s5 1.5 5 3.5-2.2 3-5 3-5-1.1-5-3"/></svg></div><h3>Uzman hakedişi</h3><p>Uzman payları seanslardan hesaplanır; hakediş ve ödemeler muhasebede birlikte izlenir.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Raporlar ve takip</h3><p>Gelmeyen danışanlar, bekleyen tahsilat ve dönem özetleri; takip gerektirenler öne çıkar.</p></div></div>
 </div></section>
 
-<section id="roller"><div class="w">
+<section class="soft"><div class="w split">
+<div><h2>Danışanın tüm geçmişi, bir tıkla</h2><p>Danışan satırına tıklayın; randevular, tahsilat durumu, veli ve uzman bilgisi, dosyalar ve formlar karşınıza gelsin.</p>
+<ul class="ticks"><li>Randevu geçmişi ve ödeme durumu</li><li>Veliye WhatsApp ile form gönderimi</li><li>Kaydı kimin, ne zaman oluşturduğu</li></ul></div>
+<div class="shot"><img src="danisan-karti.webp" width="1400" height="931" alt="Serenus danışan kartı" loading="lazy"></div>
+</div></section>
+
+<section id="nasil"><div class="w">
+<div class="hd"><h2>Nasıl başlarız?</h2><p>Üç adımda, sizi yormadan.</p></div>
+<div class="steps">
+<div class="card"><h3>Demo talep edin</h3><p>Formu doldurun veya bize yazın; sizinle iletişime geçelim.</p></div>
+<div class="card"><h3>Paneli birlikte inceleyelim</h3><p>Merkezinizin işleyişine göre paneli gösterir, sorularınızı yanıtlarız.</p></div>
+<div class="card"><h3>Kurulum ve kullanım</h3><p>Merkeziniz için panel kurulur, danışan listeniz aktarılır, ekibiniz kullanmaya başlar.</p></div>
+</div></div></section>
+
+<section class="soft"><div class="w">
 <div class="hd"><h2>Herkes kendi yetkisiyle çalışır</h2><p>Merkez içinde üç rol bulunur; her kullanıcı yalnızca kendi işiyle ilgili ekranları görür.</p></div>
 <div class="roles">
 <div class="card"><h3>Kurucu</h3><p>Merkezin tamamını yönetir: muhasebe, hakediş, personel, ayarlar ve raporlar.</p></div>
 <div class="card"><h3>Sekreter</h3><p>Randevu, danışan kaydı, tahsilat ve evrak işlerini yürütür; kayıtlarında adı ve zamanı tutulur.</p></div>
-<div class="card"><h3>Uzman</h3><p>Kendi danışanlarını, takvimini ve seans notlarını görür; diğer uzmanların kayıtlarına erişemez.</p></div>
+<div class="card"><h3>Uzman</h3><p>Kendi danışanlarını, takvimini ve seans notlarını görür.</p></div>
 </div></div></section>
 
-<section id="guvenlik" class="soft"><div class="w split">
-<div><h2>Hassas veri için özenle tasarlandı</h2><p>Danışma merkezlerinin tuttuğu bilgiler özel nitelikli kişisel verilerdir. Serenus bu nedenle veriyi kısıtlı, kayıtlı ve kontrollü tutacak şekilde kurgulandı.</p></div>
-<ul class="ticks"><li>Veriler Avrupa Birliği’ndeki (Frankfurt) sunucularda barındırılır</li><li>Rol bazlı yetki ve işlem kaydı</li><li>Panelde üçüncü taraf takip ve reklam aracı yoktur</li><li>KVKK aydınlatma ve açık rıza formları panelde hazır</li><li>Sistemde yazılım kütüphaneleri ve yazı tipleri kendi sunucumuzdan yüklenir</li></ul>
+<section id="sss"><div class="w">
+<div class="hd"><h2>Sık sorulan sorular</h2></div>
+<div class="faq"><details><summary>Serenus kimler için?</summary><p>Psikolojik danışmanlık merkezleri, aile danışma merkezleri ve bu alandaki uzmanlar için. Kurucu, sekreter ve uzman rolleri ayrı yetkilerle çalışır.</p></details><details><summary>Mevcut danışan kayıtlarımızı aktarabilir miyiz?</summary><p>Evet. Danışan listenizi Excel dosyasından panele aktarabilirsiniz.</p></details><details><summary>Fiyatlandırma nasıl?</summary><p>Merkezin ihtiyacına göre paketler sunuyoruz. Fiyat ve paket bilgisi için demo talebinizle birlikte bize ulaşın.</p></details><details><summary>Danışan verileri nasıl korunuyor?</summary><p>Rol bazlı yetki ve işlem kaydı kullanılır. Merkez ile Serenus arasında kişisel veri işleme sözleşmesi imzalanır. Ayrıntılar için KVKK Aydınlatma Metni sayfamıza bakabilirsiniz.</p></details><details><summary>Kurulum ve destek var mı?</summary><p>Evet. Kurulum sürecinde ve kullanım boyunca teknik destek sağlanır; ayrıntılar abonelik sözleşmesinde yer alır.</p></details></div>
 </div></section>
 
 <section class="final"><div class="w">
-<h2>Merkeziniz için Serenus’u görün</h2>
-<p>Paneli birlikte inceleyelim; paket ve fiyat bilgisi için bize yazın.</p>
-<div class="cta"><a class="btn p" href="mailto:info@serenus.com.tr?subject=Serenus%20hakk%C4%B1nda%20bilgi">info@serenus.com.tr</a></div>
+<h2>Serenus’u merkeziniz için birlikte inceleyelim</h2>
+<p>Demo talebinizi iletin, sizinle iletişime geçelim.</p>
+<div class="cta"><a class="btn p" href="/demo">Demo talep et</a></div>
 </div></section>
-</main>
-
-<footer><div class="w"><span>© Serenus · Danışan Yönetim Sistemi</span><nav aria-label="Yasal"><a href="/kvkk">KVKK</a><a href="/gizlilik">Gizlilik</a><a href="/cerez">Çerezler</a><a href="/kosullar">Kullanım koşulları</a><a href="/iade">İptal ve iade</a></nav></div></footer>
-</body>
-</html>
+</main><footer><div class="w"><div class="top"><div><img src="logo-yatay.svg" alt="Serenus"><p>Danışma merkezleri için<br>danışan yönetim sistemi</p></div>
+<div><h4>İletişim</h4><ul><li><a href="mailto:info@serenus.com.tr">info@serenus.com.tr</a></li><li><a href="tel:+905074527500">0507 452 75 00</a></li><li><a href="https://www.instagram.com/serenusdym" rel="noopener">Instagram</a></li></ul></div>
+<div><h4>Yasal</h4><ul><li><a href="/kvkk">KVKK Aydınlatma Metni</a></li><li><a href="/gizlilik">Gizlilik Politikası</a></li><li><a href="/cerez">Çerez Politikası</a></li><li><a href="/kosullar">Kullanım Koşulları</a></li><li><a href="/iade">İptal ve İade</a></li></ul></div></div>
+<div class="bot">© Serenus · Danışan Yönetim Sistemi</div></div></footer>
+</body></html>

@@ -313,3 +313,49 @@ header{padding-top:env(safe-area-inset-top)}
  footer{padding:34px 0 calc(90px + env(safe-area-inset-bottom))}
  footer .top{gap:22px}
 }
+/* v12 */
+html{scroll-padding-top:72px}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;padding:0;flex:none;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{display:block;width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mm{display:none}
+header{position:sticky}
+/* gün kartı slaytı: tüm kareyi doldurur */
+.dayfig{padding:0;background:linear-gradient(160deg,#EAF4F8,#F8FCFD);align-items:stretch}
+.dayfig .day{width:100%;height:100%;max-width:none;border:0;border-radius:0;box-shadow:none;background:transparent;padding:clamp(18px,4.5%,40px) clamp(22px,6%,56px);display:flex;flex-direction:column;justify-content:center}
+.dayfig .slot{padding:12px 0}
+/* telefon görselleri küçüldü */
+.ph{width:200px;border-width:6px;border-radius:32px}
+.phones{gap:26px}.phones .mid{margin-top:0}
+.mob{padding-bottom:70px}
+/* iki yana yaslama yalnızca geniş ekranda */
+@media(max-width:900px){
+ details p,.hd p,.split p,.story p,.fc p,.wt p,.op p,.bd p,.rl p,.vals p,.sc span,.refc p,.lead,p{text-align:left!important;hyphens:manual}
+ header .w{gap:10px}
+ header .burger{display:flex}
+ nav.m{margin-left:auto}
+ .mm{display:grid;gap:2px;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(11,42,63,.12);padding:8px max(18px,env(safe-area-inset-left)) 16px;max-height:calc(100vh - 62px);overflow:auto}
+ .mm[hidden]{display:none}
+ .mm a{display:block;padding:14px 4px;font-weight:700;font-size:16.5px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+ .mm a.btn{margin-top:12px;border:0;text-align:center;color:#fff;height:46px;padding:0;display:flex;font-size:15.5px}
+ nav.m .btn{display:none}
+ .hero .cta{flex-direction:row;gap:10px;flex-wrap:nowrap}
+ .hero .cta .btn{flex:1 1 0;width:auto;height:44px;padding:0 10px;font-size:14.5px;white-space:nowrap}
+ .dayfig{aspect-ratio:auto}
+ .dayfig .day{padding:20px 20px}
+ .phones figure{flex:0 0 52%}
+ .ph{width:100%;border-width:5px;border-radius:26px}
+ .mob{padding-bottom:36px}
+}
+/* v13: gün kartı slaytı kareye ölçeklenir */
+.slider .dayfig{container-type:inline-size;aspect-ratio:1400/800;padding:0}
+.slider .dayfig .day{font-size:3.2cqw;padding:0 7cqw;width:100%;height:100%;justify-content:center}
+.slider .dayfig .hd2{margin-bottom:.5em}.slider .dayfig .hd2 b{font-size:1.15em}.slider .dayfig .hd2 span{font-size:.8em}
+.slider .dayfig .slot{grid-template-columns:3.6em 1fr auto;padding:.5em 0;gap:.7em}
+.slider .dayfig .slot .t{font-size:.95em}.slider .dayfig .slot .n{font-size:1em;line-height:1.25}.slider .dayfig .slot .n small{font-size:.8em}
+.slider .dayfig .pill{font-size:.75em;padding:.2em .9em}
+.slider .dayfig .alert{margin-top:.7em;padding:.5em .8em;gap:.8em}
+.slider .dayfig .alert i{width:1.9em;height:1.9em;font-size:.85em}.slider .dayfig .alert b{font-size:.9em}.slider .dayfig .alert span{font-size:.75em}
+.slider .dayfig .day{padding:0 9cqw}

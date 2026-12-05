@@ -148,3 +148,22 @@ header img{height:56px}
 .rl p{color:var(--mut);font-size:16px}
 @media(max-width:900px){header .w{height:76px}header img{height:46px}.story,.split{grid-template-columns:1fr;gap:36px}.fg{grid-template-columns:1fr}.roles{grid-template-columns:1fr}.rl+.rl{border-left:0;border-top:1px solid var(--line)}.refc{padding:26px}}
 @media(min-width:901px) and (max-width:1100px){.fg{grid-template-columns:repeat(2,1fr)}}
+/* v4: logolu referans, kimler için, telefon görselleri */
+.refbar{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--ink)}
+.refbar .w{justify-content:center;gap:12px 32px;padding-top:20px;padding-bottom:20px}
+.refbar img{height:56px;width:auto;display:block}
+.refbar .w>div{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px}
+.refbar span{opacity:1;color:var(--mut)}
+.refc .zl{display:block;height:84px;width:auto;margin:0 0 20px}
+.chips2{display:flex;flex-wrap:wrap;gap:12px;max-width:900px}
+.chips2 span{padding:11px 22px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:15.5px;box-shadow:0 2px 0 rgba(11,42,63,.04)}
+.split.rev>:first-child{order:0}
+.phones{display:flex;justify-content:center;align-items:flex-start;gap:34px;flex-wrap:wrap;position:relative}
+.phones figure{margin:0;text-align:center}
+.phones figcaption{margin-top:16px;font-weight:700;font-size:14.5px;color:rgba(255,255,255,.85)}
+.phones .mid{margin-top:44px}
+.ph{width:250px;border-radius:38px;border:8px solid #274C66;background:#0a1f2f;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.ph img{display:block;width:100%;height:auto}
+.mob{padding-bottom:110px}
+@media(max-width:900px){.phones{gap:22px}.phones .mid{margin-top:0}.ph{width:230px}.refbar img{height:46px}}
+@media(min-width:901px){.split.flip>:last-child{order:-1}}

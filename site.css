@@ -378,3 +378,16 @@ header{position:sticky}
  footer .bot{margin-top:6px;padding-top:18px;text-align:center}
  .story p{text-align:justify!important}
 }
+/* v16: slider transform tabanlı, logo/demo boyutları */
+.slider .shot{overflow:hidden}
+.slider .trk{overflow:visible;scroll-snap-type:none;scroll-behavior:auto;display:flex;transition:transform .6s cubic-bezier(.25,.7,.2,1);touch-action:pan-y}
+.slider .trk figure{flex:0 0 100%;min-width:0;width:100%}
+header img{height:46px}
+header .w{height:80px}
+nav.m .btn{height:38px;padding:0 20px;font-size:14px}
+footer .top>div:first-child{width:max-content;max-width:100%}
+footer .top>div:first-child img{width:0;min-width:100%;height:auto;margin-bottom:14px}
+@media(max-width:900px){header img{height:56px}header .w{height:68px}}
+header img{height:64px}
+header .w{height:86px}
+@media(max-width:900px){header img{height:60px}header .w{height:70px}}

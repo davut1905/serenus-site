@@ -34,9 +34,9 @@ var applyMV=function(){if(MQ.matches){document.documentElement.classList.add('mv
 if(document.querySelector('[data-g]')){applyMV();if(MQ.addEventListener)MQ.addEventListener('change',applyMV);
 document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a||!MQ.matches)return;var h=a.getAttribute('href');var m=h.match(/^\/?#([a-z]+)$/);if(!m||!GM[m[1]])return;e.preventDefault();showG(GM[m[1]]);try{history.replaceState(null,'','#'+m[1])}catch(x){}window.scrollTo(0,0)});
 window.addEventListener('hashchange',function(){if(MQ.matches)showG(gOf(location.hash))})}
-var s=document.getElementById('sl');if(s){var t=s.querySelector('.trk'),n=t.children.length,i=0,last=0,go=function(k){i=(k+n)%n;t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})};
-var tm;t.addEventListener('scroll',function(){var k=Math.round(t.scrollLeft/t.clientWidth);if(k!==i)i=k;clearTimeout(tm);tm=setTimeout(function(){var f=t.children[i];if(f&&Math.abs(t.scrollLeft-f.offsetLeft)>.5)t.scrollTo({left:f.offsetLeft,behavior:'instant'})},140)},{passive:true});
-['touchstart','pointerdown','wheel','keydown'].forEach(function(e){s.addEventListener(e,function(){last=Date.now()},{passive:true})});
+var s=document.getElementById('sl');if(s){var t=s.querySelector('.trk'),n=t.children.length,i=0,last=0,go=function(k){i=(k+n)%n;t.style.transform='translateX(-'+(i*100)+'%)'};
 var pv=s.querySelector('.pv'),nx=s.querySelector('.nx');if(pv)pv.addEventListener('click',function(){last=Date.now();go(i-1)});if(nx)nx.addEventListener('click',function(){last=Date.now();go(i+1)});
+var sx=null,sy=null;s.addEventListener('touchstart',function(e){last=Date.now();sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+s.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){last=Date.now();go(dx<0?i+1:i-1)}},{passive:true});
 setInterval(function(){if(document.hidden)return;if(Date.now()-last<6000)return;go(i+1)},4200)}})();</script>
 </body></html>

@@ -167,3 +167,18 @@ header img{height:56px}
 .mob{padding-bottom:110px}
 @media(max-width:900px){.phones{gap:22px}.phones .mid{margin-top:0}.ph{width:230px}.refbar img{height:46px}}
 @media(min-width:901px){.split.flip>:last-child{order:-1}}
+/* v5: önceki mavi-beyaz temaya dönüş (yapı ve içerik aynı) */
+:root{--bg:#fff;--sand:#F3F8FA;--line:#D8E5EB;--mut:#4A6574;--deep:#0E3A63}
+body{background:var(--bg)}
+header{background:rgba(255,255,255,.94)}
+.btn{border-color:var(--navy);color:var(--navy);background:#fff;height:48px;padding:0 28px}
+.btn:hover{box-shadow:0 10px 24px rgba(31,90,166,.2)}
+.btn.p{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn.p:hover{box-shadow:0 10px 24px rgba(31,90,166,.25)}
+.hero{background:radial-gradient(900px 380px at 50% -80px,#E4F3F6,transparent),linear-gradient(180deg,#F8FCFD,#fff)}
+.hero .rip{opacity:.35!important}
+.final{background:linear-gradient(135deg,var(--deep),var(--navy))}
+.final .btn{border-color:#fff;color:#fff;background:transparent}
+.final .btn.p{background:#fff;color:var(--deep)}
+.dark{background:linear-gradient(135deg,#0E3A63,#0B2A3F)}
+.chips2 span{box-shadow:none}

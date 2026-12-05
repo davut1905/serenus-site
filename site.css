@@ -267,3 +267,49 @@ details p{max-width:none}
 @media(max-width:900px){.rhd{grid-template-columns:1fr;gap:20px}}
 footer img{height:42px}
 .rhd{align-items:center}
+/* v11: mobil düzen (uygulama hissi) */
+header{padding-top:env(safe-area-inset-top)}
+@media(max-width:900px){
+ html{-webkit-text-size-adjust:100%}
+ body{font-size:16px;line-height:1.65}
+ header .w{height:62px}header img{height:40px}
+ nav.m .btn{height:40px;padding:0 18px;font-size:14.5px}
+ section{padding:44px 0}
+ .w{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+ .hd{margin-bottom:26px}.hd h2,.split h2,.final h2{font-size:clamp(24px,7vw,30px)}
+ .hero{padding:34px 0 40px}.hero .w{gap:28px}
+ .hero .lead{font-size:16.5px;margin-bottom:22px}
+ .hero .cta{flex-direction:column}.hero .cta .btn{width:100%}
+ .refbar img{height:44px}.refbar .w{padding-top:16px;padding-bottom:16px;flex-direction:column;align-items:flex-start;gap:8px}
+ .refc{padding:22px}
+ .story{gap:26px}
+ .tl::before{left:5px}
+ .st{grid-template-columns:1fr;padding-bottom:22px}.st .tm{text-align:left;font-size:19px;padding-left:28px}
+ .st .dot{position:absolute;left:0;margin:7px 0 0 0}.st{position:relative}
+ .st .bd{padding:16px 18px;margin-left:28px;max-width:none;margin-top:6px}
+ .tl::before{left:6px;top:10px}
+ .fg{gap:10px}
+ .fc{display:grid;grid-template-columns:42px 1fr;gap:0 14px;padding:16px;border-radius:16px}
+ .fc .ic{grid-row:1/3;width:42px;height:42px;margin:0}
+ .fc h3{font-size:16.5px;margin:0 0 3px}.fc p{font-size:14.5px;line-height:1.55}
+ .wg{grid-template-columns:1fr 1fr;gap:10px}
+ .wt{flex-direction:column;gap:10px;padding:14px;border-radius:14px}
+ .wt .ic{width:36px;height:36px;border-radius:10px}
+ .wt h3{font-size:15px}.wt p{font-size:13px;line-height:1.45}
+ .sc>div{padding:13px 16px}
+ .op{padding:18px;border-radius:16px}.op .ic{width:44px;height:44px}
+ .ol{gap:12px}
+ .mob{padding-bottom:50px}
+ .phones{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 -18px;padding:6px 18px 10px;scrollbar-width:none}
+ .phones::-webkit-scrollbar{display:none}
+ .phones figure{flex:0 0 66%;scroll-snap-align:center}
+ .ph{width:100%;border-width:6px;border-radius:30px}
+ .split{gap:24px}
+ .roles .rl{padding:20px}
+ .faq summary{padding:16px 30px 16px 0;font-size:16px}
+ .fab.wa{width:48px;height:48px;bottom:max(14px,env(safe-area-inset-bottom))}
+ .fab.wa svg{width:26px;height:26px}
+ .fab.up{width:44px;height:44px;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 58px)}
+ footer{padding:34px 0 calc(90px + env(safe-area-inset-bottom))}
+ footer .top{gap:22px}
+}

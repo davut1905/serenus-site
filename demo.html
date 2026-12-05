@@ -3,32 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Demo talep et · Serenus</title>
-<meta name="description" content="Serenus için demo talebi: merkezinizin işleyişine göre paneli birlikte inceleyelim.">
-<link rel="canonical" href="https://serenus.com.tr/demo">
+<title>Serenus · Danışan Yönetim Sistemi</title>
+<meta name="description" content="Serenus; psikolojik danışmanlık merkezleri ve uzmanlar için randevu, danışan kaydı, muhasebe ve hakediş takibini tek panelde toplayan danışan yönetim sistemidir.">
+<link rel="canonical" href="https://serenus.com.tr/">
 <meta name="theme-color" content="#FFFFFF">
-<meta property="og:title" content="Demo talep et · Serenus"><meta property="og:description" content="Serenus için demo talebi: merkezinizin işleyişine göre paneli birlikte inceleyelim."><meta property="og:type" content="website">
+<meta property="og:title" content="Serenus · Danışan Yönetim Sistemi"><meta property="og:description" content="Serenus; psikolojik danışmanlık merkezleri ve uzmanlar için randevu, danışan kaydı, muhasebe ve hakediş takibini tek panelde toplayan danışan yönetim sistemidir."><meta property="og:type" content="website">
 <link rel="icon" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="site.css">
 </head>
-<body><header><div class="w"><a href="/" aria-label="Serenus ana sayfa"><img src="logo-yatay.svg" alt="Serenus · Danışan Yönetim Sistemi"></a><nav class="m" aria-label="Ana menü"><a href="/#ozellikler">Özellikler</a><a href="/#nasil">Nasıl çalışır</a><a href="/#sss">Sık sorulanlar</a><a class="btn p" href="/demo">Demo talep et</a></nav></div></header>
-<main>
-<div class="hero" style="padding-bottom:36px"><div class="w">
-<span class="eyebrow">Demo talebi</span>
-<h1>Serenus’u birlikte inceleyelim</h1>
-<p class="lead">Aşağıdaki bilgileri iletin; sizinle iletişime geçip paneli merkezinizin işleyişine göre gösterelim.</p>
-</div></div>
-<section style="padding-top:20px"><div class="w">
-<form class="form" id="f" novalidate>
+<body><header><div class="w"><a href="/" aria-label="Serenus ana sayfa"><img src="logo-yatay.svg" alt="Serenus · Danışan Yönetim Sistemi"></a><nav class="m" aria-label="Ana menü"><a href="/#gun">Bir günün akışı</a><a href="/#sss">Sık sorulanlar</a><a class="btn p" href="/demo">Demo talep et</a></nav></div></header>
+<main><section style="padding:80px 0 96px;position:relative;overflow:hidden"><svg class="rip" style="right:-300px;top:-200px;width:800px;height:800px;opacity:.4" viewBox="0 0 800 800" aria-hidden="true"><circle cx="400" cy="400" r="60" opacity="0.5"/><circle cx="400" cy="400" r="112" opacity="0.455"/><circle cx="400" cy="400" r="164" opacity="0.41"/><circle cx="400" cy="400" r="216" opacity="0.365"/><circle cx="400" cy="400" r="268" opacity="0.32"/><circle cx="400" cy="400" r="320" opacity="0.275"/><circle cx="400" cy="400" r="372" opacity="0.23"/><circle cx="400" cy="400" r="424" opacity="0.185"/></svg>
+<div class="w"><div class="dm">
+<div><span class="eyebrow">Demo talebi</span><h1>Serenus’u birlikte inceleyelim</h1>
+<p class="lead">Bilgilerinizi iletin; sizinle iletişime geçip paneli merkezinizin işleyişine göre gösterelim.</p>
+<ul><li><b>1</b><span>Formu doldurun veya bize yazın</span></li><li><b>2</b><span>Sizinle iletişime geçelim</span></li><li><b>3</b><span>Paneli birlikte inceleyelim</span></li></ul></div>
+<div style="position:relative"><form class="form" id="f" novalidate>
 <div class="two"><label>Ad soyad<input name="ad" autocomplete="name" required></label><label>Telefon<input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required></label></div>
 <label>Merkez adı<input name="merkez" autocomplete="organization" required></label>
 <div class="two"><label>Uzman sayısı<select name="uzman"><option>1</option><option>2–5</option><option>6–10</option><option>10’dan fazla</option></select></label><label>Şu an kullandığınız yöntem<select name="yontem"><option>Defter / Excel</option><option>Başka bir yazılım</option><option>Kullanmıyoruz</option></select></label></div>
 <label>Eklemek istediğiniz not (isteğe bağlı)<textarea name="not"></textarea></label>
 <button class="btn p" type="submit">WhatsApp ile gönder</button>
 <p class="note">Bu form bilgileri sunucumuza kaydetmez; bilgiler WhatsApp mesajı olarak kendi telefonunuzdan bize iletilir. Tercih ederseniz <a href="mailto:info@serenus.com.tr?subject=Serenus%20demo%20talebi"><b>info@serenus.com.tr</b></a> adresine de yazabilirsiniz. <a href="/kvkk">KVKK Aydınlatma Metni</a></p>
-</form>
-</div></section>
-</main>
+</form></div>
+</div></div></section></main>
 <script>
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target;if(!f.ad.value.trim()||!f.tel.value.trim()||!f.merkez.value.trim()){(f.ad.value.trim()?(f.tel.value.trim()?f.merkez:f.tel):f.ad).focus();return}
 var t='Merhaba, Serenus için demo talep ediyorum.\n\nAd soyad: '+f.ad.value.trim()+'\nTelefon: '+f.tel.value.trim()+'\nMerkez: '+f.merkez.value.trim()+'\nUzman sayısı: '+f.uzman.value+'\nŞu anki yöntem: '+f.yontem.value+(f.not.value.trim()?'\nNot: '+f.not.value.trim():'');

@@ -444,3 +444,11 @@ a.wt.lk::after{content:"→";position:absolute;right:16px;top:14px;color:var(--c
 .gg>*{min-width:0}.gf{width:100%}.gl{max-width:100%}
 .gv{padding:64px 0 80px}
 @media(max-width:900px){.gv{padding:30px 0 40px}.gf{max-width:100%}}
+
+/* v19: titreme düzeltmesi, giriş sayfası yerleşimi */
+html{overflow-y:scroll;scrollbar-gutter:stable}
+@media(min-width:901px){.gp{order:-1}.gshot{transform:perspective(1400px) rotateY(8deg) rotateX(2deg)}.gb1{left:auto;right:-26px;bottom:34px}.gb2{right:auto;left:-10px;top:-18px}.gv{min-height:calc(100vh - 86px)}.gv .w{width:100%}.gg{min-height:520px}}
+.gv .gh{margin-top:18px;font-size:15px}
+.gv .gd{display:flex;align-items:center;flex-wrap:wrap;gap:12px;color:#fff}
+.gv .gd .btn{height:40px;padding:0 20px;font-size:14.5px;border-color:#fff;color:#fff;background:transparent;text-decoration:none}
+.gv .gd .btn:hover{background:#fff;color:var(--deep)}

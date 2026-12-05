@@ -182,3 +182,31 @@ header{background:rgba(255,255,255,.94)}
 .final .btn.p{background:#fff;color:var(--deep)}
 .dark{background:linear-gradient(135deg,#0E3A63,#0B2A3F)}
 .chips2 span{box-shadow:none}
+/* v6: kimler için, evrak düzeni, iki yana yaslı metin */
+.kim{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;margin-bottom:44px}
+.kim .hd{margin:0;max-width:none}
+.sc{display:grid;gap:12px}
+.sc>div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--cy);border-radius:14px;padding:16px 20px}
+.sc b{display:block;font:600 16.5px Poppins,sans-serif;margin-bottom:2px}
+.sc span{color:var(--mut);font-size:15px}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wt{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.wt .ic{flex:none;width:44px;height:44px;border-radius:12px;background:#E3F3F5;color:var(--cy);display:grid;place-items:center}
+.wt h3{font-size:17px;margin-bottom:4px;letter-spacing:-.01em}
+.wt p{color:var(--mut);font-size:14.5px;line-height:1.55;margin:0}
+.cap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.cap .hd{position:sticky;top:110px;margin:0}
+.ol{display:grid;gap:16px}
+.op{display:flex;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px}
+.op .ic{flex:none;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--navy),var(--cy));color:#fff;display:grid;place-items:center}
+.op h3{font-size:19px;margin-bottom:8px;letter-spacing:-.01em}
+.op p{color:var(--mut);font-size:15.5px;line-height:1.65;margin-bottom:14px}
+.op ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.op li{font-size:13px;font-weight:700;color:var(--navy);background:#EAF1FA;border-radius:999px;padding:5px 13px}
+/* paragraflar iki yana yaslı */
+details p,.hd p,.split p,.story p,.fc p,.wt p,.op p,.bd p,.rl p,.vals p,.sc span{text-align:justify;text-wrap:pretty;hyphens:auto}
+.hd[style*="center"] p{text-align:center}
+@media(max-width:900px){.kim,.cap{grid-template-columns:1fr;gap:28px}.cap .hd{position:static}.wg{grid-template-columns:1fr}.op{padding:22px 20px;gap:16px}}
+@media(min-width:901px) and (max-width:1100px){.wg{grid-template-columns:repeat(2,1fr)}}
+details p{max-width:none}
+@media(max-width:900px){.op{flex-direction:column;gap:14px}.op p,.wt p{hyphens:auto}}

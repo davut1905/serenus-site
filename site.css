@@ -259,3 +259,11 @@ details p{max-width:none}
 .slider .shot{border-top:1px solid var(--line)}
 @media(max-width:900px){.dayfig{aspect-ratio:auto;padding:22px 0}.dayfig .day{width:88%}}
 @media(max-width:900px){.arr{display:none}}
+/* v10: eşit görsel boyutu, roller, altbilgi */
+.split .shot,.split .slider{width:100%;max-width:none;margin:0}
+.shot img{aspect-ratio:1400/800;object-fit:cover;object-position:top;width:100%;height:auto;display:block}
+.rhd{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
+.rhd p{margin-bottom:18px}
+@media(max-width:900px){.rhd{grid-template-columns:1fr;gap:20px}}
+footer img{height:42px}
+.rhd{align-items:center}

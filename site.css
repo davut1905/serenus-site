@@ -359,3 +359,13 @@ header{position:sticky}
 .slider .dayfig .alert{margin-top:.7em;padding:.5em .8em;gap:.8em}
 .slider .dayfig .alert i{width:1.9em;height:1.9em;font-size:.85em}.slider .dayfig .alert b{font-size:.9em}.slider .dayfig .alert span{font-size:.75em}
 .slider .dayfig .day{padding:0 9cqw}
+/* v14: mobil sekmeli görünüm */
+@media(max-width:900px){
+ html.mv [data-g]:not(.on){display:none!important}
+ header img{height:46px}
+ .mm a.on{color:var(--navy)}
+ .phones figure{flex:0 0 44%}
+ .refbar .w{padding-top:14px;padding-bottom:14px}
+}
+.phones .ph{width:190px}
+@media(max-width:900px){.phones .ph{width:100%}}

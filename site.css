@@ -369,3 +369,12 @@ header{position:sticky}
 }
 .phones .ph{width:190px}
 @media(max-width:900px){.phones .ph{width:100%}}
+/* v15 */
+.dm .alt{margin-top:22px;color:var(--mut);font-size:15.5px}
+.dm .alt a{color:var(--navy);text-decoration:none}
+.story p{text-align:justify!important;hyphens:manual;text-wrap:pretty}
+@media(max-width:900px){
+ header img{height:52px}
+ footer .bot{margin-top:6px;padding-top:18px;text-align:center}
+ .story p{text-align:justify!important}
+}

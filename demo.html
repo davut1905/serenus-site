@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://serenus.com.tr/">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:title" content="Serenus · Danışan Yönetim Sistemi"><meta property="og:description" content="Serenus; psikolojik danışmanlık merkezleri ve uzmanlar için randevu, danışan kaydı, muhasebe ve hakediş takibini tek panelde toplayan danışan yönetim sistemidir."><meta property="og:type" content="website">
-<link rel="icon" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://serenus.com.tr/og-serenus.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://serenus.com.tr/"><meta property="og:site_name" content="Serenus"><meta property="og:locale" content="tr_TR"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Serenus"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/manrope-v23-latin_latin-ext-regular.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/manrope-v23-latin_latin-ext-700.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/poppins-v24-latin_latin-ext-600.woff2"><link rel="stylesheet" href="site.css">
 </head>
 <body><header><div class="w"><a href="/" aria-label="Serenus ana sayfa"><img src="logo-yatay.svg" alt="Serenus · Danışan Yönetim Sistemi"></a><nav class="m" aria-label="Ana menü"><a href="/#hikaye">Hikayemiz</a><a href="/#ozellikler">Özellikler</a><a href="/#gun">Bir günün akışı</a><a href="/#sss">Sık sorulanlar</a><a class="lg" href="/giris" target="_blank" rel="noopener">Giriş yap</a><a class="btn p" href="/demo">Demo talep et</a></nav><button class="burger" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button></div><div class="mm" id="mm" hidden><a href="/#home">Ana sayfa</a><a href="/#gun">Bir günün akışı</a><a href="/#kimler">Kimler için</a><a href="/#ozellikler">Özellikler</a><a href="/#evrak">Evrak takibi</a><a href="/#mobil">Mobil</a><a href="/#sss">Sık sorulanlar</a><a href="/giris" target="_blank" rel="noopener">Giriş yap</a><a class="btn p" href="/demo">Demo talep et</a></div></header>
@@ -22,14 +22,26 @@
 <label>Merkez adı<input name="merkez" autocomplete="organization" required></label>
 <div class="two"><label>Uzman sayısı<select name="uzman"><option>1</option><option>2–5</option><option>6–10</option><option>10’dan fazla</option></select></label><label>Şu an kullandığınız yöntem<select name="yontem"><option>Defter / Excel</option><option>Başka bir yazılım</option><option>Kullanmıyoruz</option></select></label></div>
 <label>Eklemek istediğiniz not (isteğe bağlı)<textarea name="not"></textarea></label>
-<button class="btn p" type="submit">WhatsApp ile gönder</button>
-<p class="note">Bu form bilgileri sunucumuza kaydetmez; bilgiler WhatsApp mesajı olarak kendi telefonunuzdan bize iletilir. <a href="/kvkk">KVKK Aydınlatma Metni</a></p>
+<input name="web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<input name="web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<input name="web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<button class="btn p" type="submit">Talebi gönder</button>
+<p class="fst" id="fst" role="alert" hidden></p>
+<p class="fst" id="fst" role="alert" hidden></p>
+<p class="fst" id="fst" role="alert" hidden></p>
+<p class="note">Bilgileriniz yalnızca demo talebinizi yanıtlamak için e-posta ile bize iletilir. <a href="/kvkk">KVKK Aydınlatma Metni</a></p>
 </form></div>
 </div></div></section></main>
 <script>
-document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target;if(!f.ad.value.trim()||!f.tel.value.trim()||!f.merkez.value.trim()){(f.ad.value.trim()?(f.tel.value.trim()?f.merkez:f.tel):f.ad).focus();return}
-var t='Merhaba, Serenus için demo talep ediyorum.\n\nAd soyad: '+f.ad.value.trim()+'\nTelefon: '+f.tel.value.trim()+'\nMerkez: '+f.merkez.value.trim()+'\nUzman sayısı: '+f.uzman.value+'\nŞu anki yöntem: '+f.yontem.value+(f.not.value.trim()?'\nNot: '+f.not.value.trim():'');
-window.open('https://wa.me/905074527500?text='+encodeURIComponent(t),'_blank','noopener')});
+(function(){var f=document.getElementById('f'),btn=f.querySelector('button[type=submit]'),st=document.getElementById('fst');
+function wa(d){var t='Merhaba, Serenus için demo talep ediyorum.\n\nAd soyad: '+d.ad+'\nTelefon: '+d.tel+'\nMerkez: '+d.merkez+'\nUzman sayısı: '+d.uzman+'\nŞu anki yöntem: '+d.yontem+(d.not?'\nNot: '+d.not:'');return 'https://wa.me/905074527500?text='+encodeURIComponent(t)}
+f.addEventListener('submit',function(e){e.preventDefault();
+var d={ad:f.ad.value.trim(),tel:f.tel.value.trim(),merkez:f.merkez.value.trim(),uzman:f.uzman.value,yontem:f.yontem.value,not:f.not.value.trim(),web:f.web.value};
+if(!d.ad||!d.tel||!d.merkez){(d.ad?(d.tel?f.merkez:f.tel):f.ad).focus();return}
+var old=btn.textContent;btn.disabled=true;btn.textContent='Gönderiliyor…';st.hidden=true;
+function done(){f.innerHTML='<div class="fok"><h3>Talebiniz alındı</h3><p>Teşekkür ederiz. En kısa sürede sizinle iletişime geçeceğiz.</p><p>Acil bir durumda <a href="https://wa.me/905074527500" target="_blank" rel="noopener"><b>WhatsApp</b></a> ile de yazabilirsiniz.</p></div>'}
+function fail(){btn.disabled=false;btn.textContent=old;st.innerHTML='Talebiniz şu an iletilemedi. Lütfen <a href="'+wa(d)+'" target="_blank" rel="noopener"><b>WhatsApp ile gönderin</b></a> veya info@serenus.com.tr adresine yazın.';st.hidden=false}
+fetch('/api/demo',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(r.ok&&j&&j.ok)done();else fail()})}).catch(fail)})})();
 </script><footer><div class="w"><div class="top"><div><img src="logo-yatay.svg" alt="Serenus"><p>Danışma merkezleri için<br>danışan yönetim sistemi</p></div>
 <div><h4>İletişim</h4><ul><li><a href="mailto:info@serenus.com.tr">info@serenus.com.tr</a></li><li><a href="tel:+905074527500">0507 452 75 00</a></li><li><a href="https://www.instagram.com/serenusdym" target="_blank" rel="noopener noreferrer">Instagram</a></li></ul></div>
 <div><h4>Yasal</h4><ul><li><a href="/kvkk">KVKK Aydınlatma Metni</a></li><li><a href="/gizlilik">Gizlilik Politikası</a></li><li><a href="/cerez">Çerez Politikası</a></li><li><a href="/kosullar">Kullanım Koşulları</a></li><li><a href="/iade">İptal ve İade</a></li></ul></div></div>

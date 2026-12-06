@@ -452,3 +452,8 @@ html{overflow-y:scroll;scrollbar-gutter:stable}
 .gv .gd{display:flex;align-items:center;flex-wrap:wrap;gap:12px;color:#fff}
 .gv .gd .btn{height:40px;padding:0 20px;font-size:14.5px;border-color:#fff;color:#fff;background:transparent;text-decoration:none}
 .gv .gd .btn:hover{background:#fff;color:var(--deep)}
+
+/* v20: demo formu durum mesajları */
+.fst{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:#FDECEA;color:#8A1C12;font-weight:600;font-size:14.5px;line-height:1.5}
+.fst a{color:#8A1C12;text-decoration:underline}
+.fok{padding:18px 4px}.fok h3{font:600 24px Poppins,sans-serif;color:var(--ink);margin:0 0 10px}.fok p{margin:0 0 10px;color:var(--mut)}.fok a{color:var(--navy)}

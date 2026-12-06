@@ -36,5 +36,12 @@
     }
    ]
   }
+ ],
+ "redirects": [
+  {
+   "source": "/giris",
+   "destination": "/",
+   "permanent": false
+  }
  ]
 }
